@@ -11,7 +11,7 @@ val zonesFilterFn = {(z: String) => z == "America/Santiago" || z == "Pacific/Hon
 
 zonesFilter := zonesFilterFn
 
-dbVersion := TzdbPlugin.Version("2019c")
+dbVersion := TzdbPlugin.Version("2026f")
 
 // doesn't work to do this `inThisBuild`
 lazy val commonSettings = Seq(

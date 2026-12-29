@@ -9,7 +9,7 @@ crossScalaVersions := Seq("2.13.18", "2.12.21", "3.3.6")
 
 tzdbPlatform := TzdbPlugin.Platform.Jvm
 
-dbVersion := TzdbPlugin.Version("2019c")
+dbVersion := TzdbPlugin.Version("2026f")
 
 // The generated provider must parse in a codebase that has turned significant
 // indentation OFF. Brace syntax is valid either way, indentation-based syntax is not,
