@@ -66,7 +66,7 @@ If you want TZDB to be in multiple cross projects then include the plugin in a p
       .in(file("modules/tzdb"))
       .settings(
         name := "tzdb",
-        dbVersion := TzdbPlugin.Version("2024a")
+        dbVersion := TzdbPlugin.Version("2026f")
       )
       .jsConfigure(
         _.enablePlugins(TzdbPlugin)
@@ -95,7 +95,7 @@ zonesFilter := {(z: String) => z == "America/Santiago" || z == "Pacific/Honolulu
   `dbVersion` is unused in that case, so pin the version wherever the directory comes from.
 
 ```scala
-tzdbLocalDir := Some(file("/path/to/tzdata2024a"))
+tzdbLocalDir := Some(file("/path/to/tzdata2026f"))
 ```
 
   Note this REPLACES the download rather than seeding it: if the directory is missing the
